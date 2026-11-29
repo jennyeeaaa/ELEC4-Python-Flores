@@ -4,3 +4,6 @@ Course: ELEC 4 - Python
 
 GitHub Repository Link:
 https://github.com/jennyeeaaa/ELEC4-Python-Flores
+
+Merged Pull Request Link:
+https://github.com/jennyeeaaa/ELEC4-Python-Flores/pull/1
